@@ -34,4 +34,7 @@ It seems our brain has specialized cells to detect the vertical line and horizon
 [Loss Functions](https://alexisalulema.com/2017/12/07/loss-functions-part-1/)
 
 **Cost function and GD:**
+
 A nice animation to show how cost function is related to **w** and **b** in linear regression is [here.](https://towardsdatascience.com/gradient-descent-animation-1-simple-linear-regression-e49315b24672)
+
+Another source to show how step size and the shape of cost functions are important in finding the minimum [here.](https://fa.bianp.net/teaching/2018/eecs227at/gradient_descent.html)
