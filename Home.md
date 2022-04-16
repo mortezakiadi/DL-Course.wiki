@@ -15,3 +15,7 @@
 ![image](https://user-images.githubusercontent.com/78783675/163693598-7a8febc0-f18a-4053-be35-5af6b3dd34b7.png)
 
 [Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/)
+
+The term **convolution** means applying some operation in one function by another function to fold it to a third function (f*g)
+For example for Convolutional NN (CNN):
+[Intuitively Understanding Convolutions for Deep Learning](https://towardsdatascience.com/intuitively-understanding-convolutions-for-deep-learning-1f6f42faee1)
