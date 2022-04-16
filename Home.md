@@ -10,3 +10,6 @@
 **Feed-Forward:**
 
 ![image](https://user-images.githubusercontent.com/78783675/163693521-11d1150b-4008-4233-888f-b27f120d2157.png)
+
+**Backpropagation**
+![image](https://user-images.githubusercontent.com/78783675/163693598-7a8febc0-f18a-4053-be35-5af6b3dd34b7.png)
