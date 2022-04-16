@@ -5,3 +5,4 @@
 **Activation Functions:**
 ![image](https://user-images.githubusercontent.com/78783675/163685106-6b00a23f-3959-451c-b13d-97dabec6e37c.png)
 
+[A visual proof that neural nets can compute any function](http://neuralnetworksanddeeplearning.com/chap4.html)
