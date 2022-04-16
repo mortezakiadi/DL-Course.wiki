@@ -20,6 +20,4 @@ The term **convolution** means applying some operation in one function by anothe
 For example for Convolutional NN (CNN):
 [Intuitively Understanding Convolutions for Deep Learning](https://towardsdatascience.com/intuitively-understanding-convolutions-for-deep-learning-1f6f42faee1)
 
-And here is another visual animation about CNN:
-
-[Convolutional Neural Networks (CNNs / ConvNets)](https://cs231n.github.io/convolutional-networks/)
+And here is another visual animation about CNN: [Convolutional Neural Networks (CNNs / ConvNets)](https://cs231n.github.io/convolutional-networks/)
