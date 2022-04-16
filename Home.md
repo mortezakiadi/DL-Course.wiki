@@ -6,3 +6,7 @@
 ![image](https://user-images.githubusercontent.com/78783675/163685106-6b00a23f-3959-451c-b13d-97dabec6e37c.png)
 
 [A visual proof that neural nets can compute any function](http://neuralnetworksanddeeplearning.com/chap4.html)
+
+Feed-Forward:
+
+![image](https://user-images.githubusercontent.com/78783675/163693521-11d1150b-4008-4233-888f-b27f120d2157.png)
