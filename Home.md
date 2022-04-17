@@ -58,4 +58,4 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 **Comparing GPUs, AWS Inferentia and Amazon Elastic Inference (EI):**
 [AI accelerators](https://towardsdatascience.com/a-complete-guide-to-ai-accelerators-for-deep-learning-inference-gpus-aws-inferentia-and-amazon-7a5d6804ef1c)
 
-<img width="589" alt="image" src="https://user-images.githubusercontent.com/78783675/163696397-2bbb3267-42be-409f-b0b4-20bf2e5ec794.png">
+<img width="628" alt="image" src="https://user-images.githubusercontent.com/78783675/163696445-4c03485c-937f-499c-abd0-802431418632.png">
