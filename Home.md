@@ -49,8 +49,10 @@ Another source to show how **step size** (**learning rate**) and the shape of co
 
 Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=1&regularizationRate=0&noise=0&networkShape=4,2&seed=0.37142&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false). Change the value of **learning rate** to see how that changes the way the NN learns.
 
-EFA vs. ENA:
+**EFA vs. ENA:**
 
 <img width="953" alt="image" src="https://user-images.githubusercontent.com/78783675/163695951-6f643ab9-8187-43da-a1a8-688376883379.png">
+
+[AWS HPC WORKSHOPS](https://www.hpcworkshops.com/)
 
 
