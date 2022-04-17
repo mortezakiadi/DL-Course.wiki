@@ -33,10 +33,10 @@ It seems our brain has specialized cells to detect the vertical line and horizon
 
 [Loss Functions](https://alexisalulema.com/2017/12/07/loss-functions-part-1/)
 
-**Cost function and GD:**
+**Cost function, learning rate and GD:**
 
 A nice animation to show how cost function is related to **w** and **b** in linear regression is [here.](https://towardsdatascience.com/gradient-descent-animation-1-simple-linear-regression-e49315b24672)
 
-Another source to show how **step size** or **learning rate** and the shape of cost functions are important in finding the minimum [here.](https://fa.bianp.net/teaching/2018/eecs227at/gradient_descent.html)
+Another source to show how **step size** (**learning rate**) and the shape of cost functions are important in finding the minimum [here.](https://fa.bianp.net/teaching/2018/eecs227at/gradient_descent.html)
 
 Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=1&regularizationRate=0&noise=0&networkShape=4,2&seed=0.37142&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false). Change the value of **learning rate** to see how that changes the way the NN learns.
