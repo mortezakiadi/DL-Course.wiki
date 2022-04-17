@@ -60,6 +60,8 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 
 <img width="628" alt="image" src="https://user-images.githubusercontent.com/78783675/163696445-4c03485c-937f-499c-abd0-802431418632.png">
 
+
+
 **Synchronous and asynchronous training:**
 
 ![image](https://user-images.githubusercontent.com/78783675/163700525-1a486852-67fa-4ae3-b67f-18551e47288e.png)
