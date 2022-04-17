@@ -16,6 +16,14 @@
 
 [Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/)
 
+![image](https://user-images.githubusercontent.com/78783675/163695450-1429e266-272a-4dc7-9412-3ac00c32a71b.png)
+
+**NN Architecture:**
+
+![image](https://user-images.githubusercontent.com/78783675/163695478-ef9d83f2-6777-4f89-abf1-998d9c1bf8be.png)
+
+
+
 **Convolution:**
 ![image](https://user-images.githubusercontent.com/78783675/163694183-c47ac59d-f774-401b-8eec-5c87e70c1895.png)
 
