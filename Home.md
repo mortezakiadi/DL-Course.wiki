@@ -53,6 +53,6 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 
 <img width="953" alt="image" src="https://user-images.githubusercontent.com/78783675/163695951-6f643ab9-8187-43da-a1a8-688376883379.png">
 
-[AWS HPC WORKSHOPS](https://www.hpcworkshops.com/)
+[AWS HPC Workshops](https://www.hpcworkshops.com/)
 
 
