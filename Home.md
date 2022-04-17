@@ -55,4 +55,5 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 
 [AWS HPC Workshops](https://www.hpcworkshops.com/)
 
-
+**Comparing GPUs, AWS Inferentia and Amazon Elastic Inference (EI):**
+[AI accelerators](https://towardsdatascience.com/a-complete-guide-to-ai-accelerators-for-deep-learning-inference-gpus-aws-inferentia-and-amazon-7a5d6804ef1c)
