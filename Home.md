@@ -68,6 +68,7 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 
 **CUDA and GPU:**
 
-![image](https://user-images.githubusercontent.com/78783675/163757162-093bd22c-358f-4bd5-adcb-fb39505016c9.png)
+![image](https://user-images.githubusercontent.com/78783675/163757262-9d946c9f-363e-4a62-b411-9af5640a371e.png)
+
 
 
