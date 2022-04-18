@@ -1,6 +1,6 @@
 **A simple Perceptron:**
 
-<img width="646" alt="image" src="https://user-images.githubusercontent.com/78783675/163863359-ee459456-e37c-42ea-8073-eaddedf426ca.png">
+<img width="646" alt="image" src="https://user-images.githubusercontent.com/78783675/163865497-435a5255-46b6-4ea8-8b48-8979b0072475.png">
 
 
 **How the activation function helps in the learning process:**
