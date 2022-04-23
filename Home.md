@@ -90,3 +90,10 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 
 <img width="1267" alt="image" src="https://user-images.githubusercontent.com/78783675/164948228-97d2167f-b0cc-4f02-83a9-920b875262e0.png">
 
+
+
+<img width="1102" alt="image" src="https://user-images.githubusercontent.com/78783675/164948249-b7a16bfa-006d-4806-8aba-2a4fe8875f30.png">
+
+
+![image](https://user-images.githubusercontent.com/78783675/164948268-60c8e85e-f72b-4bf8-accd-8f81e60e8923.png)
+
