@@ -86,3 +86,7 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 ![image](https://user-images.githubusercontent.com/78783675/163857426-d06d0e50-c9c6-4deb-98cf-2db88d29917d.png)
 
 
+**MXNet**
+
+<img width="1267" alt="image" src="https://user-images.githubusercontent.com/78783675/164948228-97d2167f-b0cc-4f02-83a9-920b875262e0.png">
+
