@@ -98,6 +98,13 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 ![image](https://user-images.githubusercontent.com/78783675/164948268-60c8e85e-f72b-4bf8-accd-8f81e60e8923.png)
 
 
-**Using CNN and Fully Connected Network**
+**Using CNN and Fully Connected Network:**
 
 ![image](https://user-images.githubusercontent.com/78783675/164949744-0d335e45-e603-453a-b993-a47d4ecb43bb.png)
+
+**Transfer Learning and Gluon Zoo:**
+
+![image](https://user-images.githubusercontent.com/78783675/164950042-cbdf2135-a083-4115-9cf0-3046aab4650e.png)
+
+[Gluon Zoo](https://cv.gluon.ai/model_zoo/index.html)
+
