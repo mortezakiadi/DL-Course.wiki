@@ -109,5 +109,13 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 
 ![image](https://user-images.githubusercontent.com/78783675/164950042-cbdf2135-a083-4115-9cf0-3046aab4650e.png)
 
+Transfer Learning: 
+
+We usually start with an existing pre-trained network, then we remove the last activation function (usually softmax) and treat the final pool later as a feature extractor. Then we connect the FC laters to the head of network. Then the new FC later is fined tuned.
+
+
+![image](https://user-images.githubusercontent.com/78783675/170623741-397297eb-bfca-4742-b3cf-6f8fd848d59c.png)
+
+
 [Gluon Zoo](https://cv.gluon.ai/model_zoo/index.html)
 
