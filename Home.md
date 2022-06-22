@@ -26,7 +26,7 @@
 
 
 **Convolution:**
-![image](https://user-images.githubusercontent.com/78783675/163694183-c47ac59d-f774-401b-8eec-5c87e70c1895.png)
+
 
 
 The term **convolution** means applying some operation in one function by another function to fold it to a third function (f*g)
@@ -67,9 +67,7 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 
 ![image](https://user-images.githubusercontent.com/78783675/163700525-1a486852-67fa-4ae3-b67f-18551e47288e.png)
 
-**CUDA and GPU:**
 
-![image](https://user-images.githubusercontent.com/78783675/163757312-55194d85-bdae-49cd-8a32-49856f6b8d6f.png)
 
 
 **Intel BigDL Library:**
@@ -79,7 +77,6 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 `https://media.nips.cc/Conferences/2016/Slides/6203-Slides.pdf`
 
 
-![image](https://user-images.githubusercontent.com/78783675/163857426-d06d0e50-c9c6-4deb-98cf-2db88d29917d.png)
 
 
 **MXNet**
