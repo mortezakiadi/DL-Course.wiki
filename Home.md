@@ -1,4 +1,4 @@
-## Mindmap links:
+### Mindmap links:
 
 [Deep Learning](https://www.xmind.net/m/iksuaQ)
 
@@ -7,8 +7,7 @@
 
 <img width="646" alt="image" src="https://user-images.githubusercontent.com/78783675/163865497-435a5255-46b6-4ea8-8b48-8979b0072475.png">
 
-
-**How the activation function helps in the learning process:**
+### How the activation function helps in the learning process:
 
 <img width="796" alt="image" src="https://user-images.githubusercontent.com/78783675/163685042-ac710ece-e020-4bd4-a123-d4de7815e3aa.png">
 
@@ -16,13 +15,8 @@
 ## A visual proof that neural nets can compute any function:
 [A visual proof that neural nets can compute any function](http://neuralnetworksanddeeplearning.com/chap4.html)
 
-**Feed-Forward:**
 
-![image](https://user-images.githubusercontent.com/78783675/163693521-11d1150b-4008-4233-888f-b27f120d2157.png)
-
-**Backpropagation:**
-![image](https://user-images.githubusercontent.com/78783675/163693598-7a8febc0-f18a-4053-be35-5af6b3dd34b7.png)
-
+### Neural Network Zoo
 [Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/)
 
 ![image](https://user-images.githubusercontent.com/78783675/163695450-1429e266-272a-4dc7-9412-3ac00c32a71b.png)
