@@ -1,10 +1,10 @@
 **A simple Perceptron:**
 
-![image](https://user-images.githubusercontent.com/78783675/169720246-9e0497bb-02d9-419d-8a3c-fae51a27139c.png)
-
 
 <img width="646" alt="image" src="https://user-images.githubusercontent.com/78783675/163865497-435a5255-46b6-4ea8-8b48-8979b0072475.png">
 
+** Artificial Neuron
+![image](https://user-images.githubusercontent.com/78783675/175081162-88391b79-c508-4803-93fb-4ac1eb81fff9.png)
 
 **How the activation function helps in the learning process:**
 
