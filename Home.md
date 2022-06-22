@@ -21,9 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/78783675/163695450-1429e266-272a-4dc7-9412-3ac00c32a71b.png)
 
-**NN Architecture:**
 
-![image](https://user-images.githubusercontent.com/78783675/163695478-ef9d83f2-6777-4f89-abf1-998d9c1bf8be.png)
 
 
 
