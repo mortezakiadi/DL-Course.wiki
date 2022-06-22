@@ -1,5 +1,8 @@
-Mindmap links:
+**Mindmap links:
+
 [Deep Learning](https://www.xmind.net/m/iksuaQ)
+
+[MXNet](https://www.xmind.net/m/uvVGmd)
 
 **A simple Perceptron:**
 
