@@ -1,3 +1,6 @@
+Mindmap links:
+[Deep Learning](https://www.xmind.net/m/iksuaQ)
+
 **A simple Perceptron:**
 
 
