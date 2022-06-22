@@ -77,16 +77,6 @@ Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#a
 `https://media.nips.cc/Conferences/2016/Slides/6203-Slides.pdf`
 
 
-
-
-**MXNet**
-
-
-
-
-![image](https://user-images.githubusercontent.com/78783675/164948268-60c8e85e-f72b-4bf8-accd-8f81e60e8923.png)
-
-
 **Using CNN and Fully Connected Network:**
 
 ![image](https://user-images.githubusercontent.com/78783675/164949744-0d335e45-e603-453a-b993-a47d4ecb43bb.png)
