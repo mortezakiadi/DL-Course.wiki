@@ -5,7 +5,8 @@
 [MXNet](https://www.xmind.net/m/uvVGmd)
 
 Activation functions animations:
-https://vitalflux.com/wp-content/uploads/2020/10/activation_functions.gif
+
+[[https://vitalflux.com/wp-content/uploads/2020/10/activation_functions.gif]]
 
 <img width="646" alt="image" src="https://user-images.githubusercontent.com/78783675/163865497-435a5255-46b6-4ea8-8b48-8979b0072475.png">
 
