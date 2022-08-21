@@ -38,6 +38,10 @@ For example for Convolutional NN (CNN):
 
 And here is another visual animation about CNN: [Convolutional Neural Networks (CNNs / ConvNets)](https://cs231n.github.io/convolutional-networks/)
 
+
+[Types of Convolution Kernels : Simplified](https://towardsdatascience.com/types-of-convolution-kernels-simplified-f040cb307c37)
+
+
 It seems our brain has specialized cells to detect the vertical line and horizontal line, see figure 3 in the following link:
 [https://physoc.onlinelibrary.wiley.com/doi/pdf/10.1113/jphysiol.2009.170209](https://physoc.onlinelibrary.wiley.com/doi/pdf/10.1113/jphysiol.2009.170209)
 
