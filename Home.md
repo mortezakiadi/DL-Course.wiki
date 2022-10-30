@@ -1,6 +1,6 @@
 ### Mindmap links:
 
-[Deep Learning](https://www.xmind.net/m/ba5KCW)
+[Deep Learning](https://xmind.app/m/iksuaQ/)
 
 [MXNet](https://www.xmind.net/m/uvVGmd)
 
